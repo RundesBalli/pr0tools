@@ -10,6 +10,7 @@ $routes = [
   /**
    * Pages
    */
-  'main' => 'main.php'
+  'main' => 'main.php',
+  '404' => '404.php',
 ];
 ?>

@@ -23,5 +23,5 @@ RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 
-# Rules for everything
-RewriteRule . / [NC,L,QSA,R=301]
+# Everything that doesn't exist is answered with the 404 page (without redirect)
+RewriteRule . /index.php?page=404 [L]
