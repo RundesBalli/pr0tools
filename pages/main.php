@@ -34,10 +34,22 @@ foreach($ci as $key => $c) {
    * Iterate through items in category.
    */
   foreach($c['items'] as $item) {
+    /**
+     * Read the real thumbnail size, so that the browser can reserve the space before the image is loaded.
+     * If there is no (valid) thumbnail, the fallback thumbnail (fallback.png, 300x200) is shown instead.
+     */
+    $thumb = $item['thumb'];
+    $thumbFile = __DIR__.DIRECTORY_SEPARATOR.'..'.DIRECTORY_SEPARATOR.'public'.DIRECTORY_SEPARATOR.'assets'.DIRECTORY_SEPARATOR.'thumbs'.DIRECTORY_SEPARATOR.$thumb.'.png';
+    $thumbSize = (is_file($thumbFile) ? getimagesize($thumbFile) : FALSE);
+    if($thumbSize === FALSE) {
+      $thumb = 'fallback';
+      $thumbSize = [300, 200];
+    }
+
     $content.=
     '<div class="item">
       <a href="'.escape($item['url']).'" target="_blank" rel="noopener">
-        <img src="/assets/thumbs/'.rawurlencode($item['thumb']).'.png" alt="'.escape($item['name']).'">
+        <img src="/assets/thumbs/'.rawurlencode($thumb).'.png" alt="'.escape($item['name']).'" width="'.$thumbSize[0].'" height="'.$thumbSize[1].'" loading="lazy">
       </a>
       <div class="infos">
         <div class="project">
