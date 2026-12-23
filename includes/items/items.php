@@ -119,7 +119,7 @@ $ci = [
         'thumb' => 'pr0mart',
         'name' => 'pr0mart',
         'author' => 'pr0mart',
-        'description' => 'Der offizielle pr0gramm Merchandise Shop',
+        'description' => 'Der offizielle pr0gramm Merchandise Shop (derzeit geschlossen)',
       ],
       [
         'url' => 'https://z0cken.com/',
