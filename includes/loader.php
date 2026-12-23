@@ -6,6 +6,11 @@
  */
 
 /**
+ * Functions
+ */
+require_once(__DIR__.DIRECTORY_SEPARATOR.'functions'.DIRECTORY_SEPARATOR.'escape.php');
+
+/**
  * Items
  */
 require_once(__DIR__.DIRECTORY_SEPARATOR.'items'.DIRECTORY_SEPARATOR.'items.php');

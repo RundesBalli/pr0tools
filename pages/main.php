@@ -19,7 +19,7 @@ $content.= '<p><span class="fas icon">&#xf796;</span>Du möchtest eine *.pr0.too
  */
 $content.= '<div id="navigationButtons">';
 foreach(array_keys($ci) as $key) {
-  $content.= '<a href="#'.$key.'">'.$ci[$key]['title'].'</a>';
+  $content.= '<a href="#'.escape($key).'">'.escape($ci[$key]['title']).'</a>';
 }
 $content.= '</div>';
 
@@ -27,7 +27,7 @@ $content.= '</div>';
  * Iterate through categories and items
  */
 foreach($ci as $key => $c) {
-  $content.= '<h2 id="'.$key.'"><span class="'.$c['fa'].' icon">&#x'.$c['symbol'].';</span>'.$c['title'].'</h2>'.
+  $content.= '<h2 id="'.escape($key).'"><span class="'.escape($c['fa']).' icon">&#x'.escape($c['symbol']).';</span>'.escape($c['title']).'</h2>'.
   '<div class="items">';
 
   /**
@@ -36,15 +36,15 @@ foreach($ci as $key => $c) {
   foreach($c['items'] as $item) {
     $content.=
     '<div class="item">
-      <a href="'.$item['url'].'" target="_blank" rel="noopener">
-        <img src="/assets/thumbs/'.$item['thumb'].'.png" alt="'.$item['name'].'">
+      <a href="'.escape($item['url']).'" target="_blank" rel="noopener">
+        <img src="/assets/thumbs/'.rawurlencode($item['thumb']).'.png" alt="'.escape($item['name']).'">
       </a>
       <div class="infos">
         <div class="project">
-          <div class="name"><a href="'.$item['url'].'" target="_blank" rel="noopener">'.$item['name'].'</a></div>
-          <span class="smaller">von <a href="https://pr0gramm.com/user/'.$item['author'].'" target="_blank" rel="noopener">'.$item['author'].'</a></span>
+          <div class="name"><a href="'.escape($item['url']).'" target="_blank" rel="noopener">'.escape($item['name']).'</a></div>
+          <span class="smaller">von <a href="https://pr0gramm.com/user/'.rawurlencode($item['author']).'" target="_blank" rel="noopener">'.escape($item['author']).'</a></span>
         </div>
-        '.nl2br($item['description']).'
+        '.nl2br(escape($item['description'])).'
       </div>
     </div>';
   }
