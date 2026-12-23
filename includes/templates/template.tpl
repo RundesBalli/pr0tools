@@ -32,7 +32,7 @@ https://github.com/RundesBalli/pr0tools
   </head>
   <body>
     <div id="header">
-      <a href="/"><img src="/assets/images/header.png" alt="Header"></a>
+      <a href="/"><img src="/assets/images/header.png" alt="pr0.tools" width="484" height="150"></a>
     </div>
     <div id="content">
       {CONTENT}
