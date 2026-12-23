@@ -185,13 +185,6 @@ $ci = [
         'description' => 'Passt auf Tastendruck die Höhe des angezeigten Bildes an und macht es so möglich erwas höhere Bilder auf kleineren Monitoren zu anzuschauen ohne zu scrollen',
       ],
       [
-        'url' => 'https://pr0gramm.com/new/3568968',
-        'thumb' => 'sch0ngesehen',
-        'name' => 'sch0ngesehen',
-        'author' => 'Mwni',
-        'description' => 'Ein Browseraddon um anzuzeigen, welche Posts man bereits gesehen hat',
-      ],
-      [
         'url' => 'https://addons.mozilla.org/de/firefox/collections/17356040/pr0-Themes/',
         'thumb' => 'themes',
         'name' => 'Themes für Firefox',
@@ -211,13 +204,6 @@ $ci = [
         'name' => 'Keybindings Remapper',
         'author' => 'tecoguy',
         'description' => 'Userscript für Tampermonkey o.ä. um Keybindings auf pr0gramm zu ändern.',
-      ],
-      [
-        'url' => 'https://github.com/pr0-dev/pr0-tv',
-        'thumb' => 'pr0tv',
-        'name' => 'pr0-TV',
-        'author' => 'TheShad0w',
-        'description' => 'Das Userscript bringt pr0-TV als Feature zurück!',
       ],
     ],
   ],
