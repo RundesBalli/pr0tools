@@ -108,11 +108,11 @@ $ci = [
     'fa' => 'fas',
     'items' => [
       [
-        'url' => 'https://app.pr0gramm.com/',
+        'url' => 'https://pr0.app/app',
         'thumb' => 'app',
-        'name' => 'pr0gramm Android App',
-        'author' => 'Mopsalarm',
-        'description' => 'Die offizielle pr0gramm Android App',
+        'name' => 'pr0gramm App',
+        'author' => 'Gamb',
+        'description' => 'Die offizielle pr0gramm App',
       ],
       [
         'url' => 'https://pr0mart.com',
