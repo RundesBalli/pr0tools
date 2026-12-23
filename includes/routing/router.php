@@ -22,7 +22,7 @@ if(!empty($_GET['page'])) {
     /**
      * The route exists. Include the file.
      */
-    $route = $pageMatch[1];
+    $route = $pageMatch[0];
     $fileToInclude = PAGE_INCLUDE_DIR.$routes[$route];
     if(file_exists($fileToInclude)) {
       /**
