@@ -4,13 +4,5 @@
  * 
  * Generates the output with previous generated contents.
  */
-$output = preg_replace(
-  array(
-    '/{CONTENT}/im'
-  ),
-  array(
-    $content
-  ),
-  $template
-);
+$output = str_replace('{CONTENT}', $content, $template);
 ?>
