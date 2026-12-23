@@ -19,5 +19,5 @@ RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 
-# Everything that doesn't exist is answered with the 404 page (without redirect)
+# Everything that does not exist is answered with the 404 page (without redirect)
 RewriteRule . /index.php?page=404 [L]
